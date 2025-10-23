@@ -1,0 +1,96 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+section {
+    margin-top: 100px;
+}
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.sec {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: flex-start;
+    gap: 80px;
+}
+
+.left-side {
+    width: 25%;
+}
+
+.right-side {
+    width: 75%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: space-evenly;
+        -ms-flex-pack: space-evenly;
+            justify-content: space-evenly;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    width: 30%;
+}
+
+.left-side h4 {
+    font-size: 17px;
+    font-weight: 400;
+    color: #636060;
+    margin-bottom: 9px;
+}
+
+.left-side h1 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #010101;
+    margin-bottom: 37px;
+}
+
+.left-side p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #636060;
+}
+
+.right-side img {
+    width: 100%;
+    margin-bottom: 23px;
+}
+
+.right-side h2 {
+    font-size: 19px;
+    font-weight: 400;
+    color: #343232;
+    margin-bottom: 9px;
+}
+
+.right-side p {
+    font-size: 18px;
+    font-weight: 400;
+    color: #636060;
+}
+

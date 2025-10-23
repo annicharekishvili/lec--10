@@ -1,0 +1,47 @@
+@media only screen and (max-width: 977px) {
+    .card {
+        width: 45%;
+    }
+}
+
+@media only screen and (max-width: 650px) {
+    .card {
+        width: 70%;
+    }
+
+    .sec {
+        gap: 15px;
+    }
+
+    .left-side {
+        width: 40%;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .sec {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .left-side {
+        width: 50%;
+        margin-bottom: 20px;
+    }
+
+    .right-side {
+        width: 70%;
+    }
+}
+
+
+@media only screen and (max-width: 500px) {
+    .left-side {
+        width: 70%;
+    }
+
+    .right-side {
+        width: 90%;
+    }
+}
